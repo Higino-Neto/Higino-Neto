@@ -24,14 +24,6 @@
 
 </div>
 
-## GitHub Stats
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Higino-Neto&theme=react-dark&bg_color=0D1117&hide_border=true)
-
-</div>
-
 ## Sobre mim
 
 ```typescript
