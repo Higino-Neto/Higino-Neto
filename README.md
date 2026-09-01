@@ -17,7 +17,7 @@
 **Desenvolvedor Fullstack** trabalhando para transformar boas ideias em software de qualidade.
 
 *“The best way to predict the future is to invent it.” 
-— Alan Kay
+- Alan Kay
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/higino-neto)
 [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:higino.dev@gmail.com)
@@ -86,6 +86,6 @@ const higino = {
 <div align="center">
   
 *“Talk is cheap. Show me the code.”
-— Linus Torvalds*
+- Linus Torvalds*
 
 </div>
