@@ -55,7 +55,7 @@ const higino = {
         ]
     },
     focoAtual: "Desenvolvimento full-stack com foco em arquitetura, performance e boas práticas",
-    projetoDestaque: "Chess-Print — github.com/Higino-Neto/Chess-Print"
+    projetoDestaque: "Lyceum — github.com/Higino-Neto/lyceum"
 };
 ```
 
