@@ -1,91 +1,70 @@
-```
-┌──────────────────────────────┐
-│  h1g1no/neto :: initializing │
-└──────────────────────────────┘
-> [LOG 00:00:01] initializing runtime...
-> [LOG 00:00:02] cat README.md
-> [LOG 00:00:03] loading content...
-> [LOG 00:00:🕥] README.md
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-en-dark.svg">
+  <img src="assets/header-en-light.svg" width="100%" alt="Higino Neto. Full-stack developer. I build and ship apps for desktop, web and mobile.">
+</picture>
+</p>
 
-└─►
-```
+**[LinkedIn](https://www.linkedin.com/in/higino-neto-7a353a363/)** · **[Email](mailto:higino.dev@gmail.com)** · **[YouTube](https://www.youtube.com/@Higino_Neto)** · [Português](README.pt-BR.md)
 
-<div align="center">
+## Lyceum
 
-# Higino Neto
-  
-**Desenvolvedor Fullstack** trabalhando para transformar boas ideias em software de qualidade.
+<a href="https://higino-neto.github.io/Lyceum/"><img src="assets/lyceum.webp" width="100%" alt="The Lyceum library on a computer and on a phone, in dark and light themes"></a>
 
-*“The best way to predict the future is to invent it.” 
-- Alan Kay
+**An open-source home for your ebooks, on Windows, Linux and Android.** It reads, converts, takes notes, teaches languages and sends books to a Kindle, all offline. More than 100 people use it every month, and I have shipped 90+ releases since February 2026.
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/higino-neto)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:higino.dev@gmail.com)
+TypeScript, React, Electron, SQLite · **[Website](https://higino-neto.github.io/Lyceum/)** · **[Code](https://github.com/Higino-Neto/Lyceum)**
 
-</div>
+## More projects
 
-## Sobre mim
+<table>
+  <tr>
+    <td width="46%"><a href="https://rpgtools.duckdns.org"><img src="assets/rpg-tools.webp" width="100%" alt="A dungeon map in RPG Tools, lit only where the characters can see"></a></td>
+    <td valign="top">
 
-```typescript
-const higino = {
-    código: ["TypeScript", "JavaScript"],
-    stack: {
-        frontend: [
-            "Next.js",
-            "React",
-            "Tailwind CSS",
-            "React Query"
-        ],
-        backend: [
-            "Node.js",
-            "Next App Router",
-            "Prisma"
-        ],
-        database: [
-            "PostgreSQL"
-        ],
-        auth: [
-            "OAuth (Google, GitHub)",
-            "JWT"
-        ],
-        infra: [
-            "Supabase",
-            "Docker",
-            "Git"
-        ]
-    },
-    focoAtual: "Desenvolvimento full-stack com foco em arquitetura, performance e boas práticas",
-    projetoDestaque: "Lyceum — github.com/Higino-Neto/lyceum"
-};
-```
+### [RPG Tools](https://rpgtools.duckdns.org)
 
-## Tech Stack
+A multiplayer table for role-playing games, in the browser. Everyone sees the same map in real time, and what the game master hides never leaves the server.
 
-<div align="center">
+TypeScript, WebSocket, Three.js
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+</td>
+  </tr>
+  <tr>
+    <td width="46%"><a href="https://github.com/Higino-Neto/Chess-Print"><img src="assets/chess-print.webp" width="100%" alt="A chess diagram photographed from a book, next to the same position on a playable board"></a></td>
+    <td valign="top">
 
-</div>
+### [Chess Print](https://github.com/Higino-Neto/Chess-Print)
 
-## Vamos conversar?
+Turns a photo of a chess book into a playable board. I trained the model on 100,000 images for my school’s chess club, which has transcribed over 1,000 positions with it.
 
-- Aberto para oportunidades como **Desenvolvedor Fullstack**
-- Email: **higino.dev@gmail.com**
-- LinkedIn: **[higino-neto](https://www.linkedin.com/in/higino-neto-7a353a363/)**
+Python, PyTorch, YOLO11, FastAPI
 
----
+</td>
+  </tr>
+  <tr>
+    <td width="46%"><a href="https://www.youtube.com/watch?v=vvduiOtHvAg"><img src="assets/space-shooter.webp" width="100%" alt="Thumbnail of my video about building a 3D game in C"></a></td>
+    <td valign="top">
 
-<div align="center">
-  
-*“Talk is cheap. Show me the code.”
-- Linus Torvalds*
+### [Space Shooter](https://github.com/Higino-Neto/Space-Shooter)
 
-</div>
+The assignment was a 2D Space Invaders in C. I made it 3D, with no engine, and [told the story on YouTube](https://www.youtube.com/watch?v=vvduiOtHvAg).
+
+C, raylib
+
+</td>
+  </tr>
+</table>
+
+## What I work with
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-en-dark.svg">
+  <img src="assets/stack-en-light.svg" width="100%" alt="Web: TypeScript, React, Next.js, Node.js, Angular. Apps and data: Electron, C# and .NET, SQLite, PostgreSQL, Docker. Machine learning and systems: Python, PyTorch, FastAPI, C, Linux.">
+</picture>
+</p>
+
+## Let’s work together
+
+I study **Computer Science at UFMG**, in Belo Horizonte, Brazil, and I’m open to new projects and opportunities. If you have one in mind, **[send me an email](mailto:higino.dev@gmail.com)** or **[find me on LinkedIn](https://www.linkedin.com/in/higino-neto-7a353a363/)**.
